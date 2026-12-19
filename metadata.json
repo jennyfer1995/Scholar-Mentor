@@ -1,0 +1,6 @@
+{
+  "name": "ScholarMentor",
+  "description": "Evidence-grounded AI research mentor for PG (M.Sc.) scholars with supervisor-in-the-loop review and Crossref/OpenAlex verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
